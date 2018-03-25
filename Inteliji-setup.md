@@ -50,3 +50,26 @@ In the console at the bottom, you should see that build has finished successfull
  ``
  /mroza/MROZA-Show/MROZA-Show-ear/target/mroza-show-ear-1.0-SNAPSHOT.ear
  ``
+
+## Run JBoss in docker
+ 
+Download and install Docker. [More information.](https://docs.docker.com/install/)
+
+in /MROZA-Show run command:
+
+`docker-compose up`
+
+It will up the container with JBoss and Postgres. Mroza schema will be created. The built ear file is shared with the container from the directory.
+
+`` 
+/mroza/MROZA-Show/MROZA-Show-ear/target/mroza-show-ear-1.0-SNAPSHOT.ear
+ ``
+So to see Mroza is running you need to build project first.
+
+When Jboss finish loading the app, you should be able to see it in logs (no errors) go to the browser and search for:
+
+``
+http://127.0.0.1:8080/mroza-show-web/
+``
+
+You should see MROZA logo.
